@@ -1,0 +1,20 @@
+{
+  "name": "gtfparse",
+  "package": "gtfparse",
+  "version": "1.0.0",
+  "title": "مكتبة gtfparse للغة APL",
+  "description": "مكتبة gtfparse للغة APL. كلمات عربية للغة APL تلف حزمة gtfparse.",
+  "entry": "gtfparse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gtfparse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gtfparse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gtfparse"
+}
